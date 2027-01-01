@@ -4,15 +4,15 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup Label="EasyQuery and EasyData">
-    <PackageVersion Include="EasyData.Core" Version="1.7.0" />
-    <PackageVersion Include="EasyData.Exporters.ClosedXML" Version="1.7.0" />
-    <PackageVersion Include="EasyData.Exporters.Default" Version="1.7.0" />
-    <PackageVersion Include="Korzh.EasyQuery.DataExport" Version="7.5.1" />
-    <PackageVersion Include="Korzh.EasyQuery.Db" Version="7.5.1" />
-    <PackageVersion Include="Korzh.EasyQuery.EntityFramework6" Version="7.5.1" />
-    <PackageVersion Include="Korzh.EasyQuery.EntityFrameworkCore.Relational" Version="7.5.1" />
-    <PackageVersion Include="Korzh.EasyQuery.SqlServerGate" Version="7.5.1" />
-    <PackageVersion Include="Korzh.EasyQuery.WinForms" Version="7.5.1" />
+    <PackageVersion Include="EasyData.Core" Version="1.7.2" />
+    <PackageVersion Include="EasyData.Exporters.ClosedXML" Version="1.7.2" />
+    <PackageVersion Include="EasyData.Exporters.Default" Version="1.7.2" />
+    <PackageVersion Include="Korzh.EasyQuery.DataExport" Version="7.5.2" />
+    <PackageVersion Include="Korzh.EasyQuery.Db" Version="7.5.2" />
+    <PackageVersion Include="Korzh.EasyQuery.EntityFramework6" Version="7.5.2" />
+    <PackageVersion Include="Korzh.EasyQuery.EntityFrameworkCore.Relational" Version="7.5.2" />
+    <PackageVersion Include="Korzh.EasyQuery.SqlServerGate" Version="7.5.2" />
+    <PackageVersion Include="Korzh.EasyQuery.WinForms" Version="7.5.2" />
   </ItemGroup>
   <ItemGroup Label="Other packages">
     <PackageVersion Include="EntityFramework" Version="6.2.0" />
