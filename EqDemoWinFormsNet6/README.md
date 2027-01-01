@@ -11,8 +11,8 @@ Part of [EasyQuery samples for Windows Forms](../README.md).
 | Host | .NET 10 |
 | UI | Windows Forms |
 | Language | C# |
-| EasyQuery | 7.5.0 — `Korzh.EasyQuery.Db`, `Korzh.EasyQuery.WinForms`, `Korzh.EasyQuery.SqlServerGate`, `Korzh.EasyQuery.EntityFrameworkCore.Relational` |
-| EasyData | 1.6.0 — `EasyData.Exporters.ClosedXML`, `EasyData.Exporters.Default` |
+| EasyQuery | 7.5.2 — `Korzh.EasyQuery.Db`, `Korzh.EasyQuery.WinForms`, `Korzh.EasyQuery.SqlServerGate`, `Korzh.EasyQuery.EntityFrameworkCore.Relational` |
+| EasyData | 1.7.2 — `EasyData.Exporters.ClosedXML`, `EasyData.Exporters.Default` |
 | Database | SQL Server Express LocalDB |
 
 ## Prerequisites
